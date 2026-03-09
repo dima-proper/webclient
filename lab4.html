@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab4</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+<div class="bg-white w-80 rounded-xl shadow-md p-6 border relative group
+transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+
+    <!-- Top hover line -->
+    <div class="absolute top-0 left-0 w-full h-1 bg-transparent group-hover:bg-cyan-400 rounded-t-xl"></div>
+
+    <h2 class="text-xl font-semibold mb-3">Starter</h2>
+
+    <span class="text-xs bg-gray-100 px-2 py-1 rounded">
+7-days free then:
+</span>
+
+    <div class="mt-3 flex items-end gap-1">
+        <span class="text-3xl font-bold">$83.25</span>
+        <span class="text-gray-500 text-sm">/month</span>
+    </div>
+
+    <p class="text-gray-500 text-sm mb-4">
+        Billed yearly at $999.00
+    </p>
+
+    <!-- BUTTON + TOOLTIP -->
+    <div class="relative group/button mb-5">
+
+        <button class="w-full border border-gray-400 py-2 rounded-lg font-medium
+hover:bg-gray-100 transition">
+            Downgrade to Starter
+        </button>
+
+        <!-- Tooltip -->
+        <div class="absolute left-1/2 -translate-x-1/2 -top-14
+bg-gray-800 text-white text-xs px-3 py-2 rounded
+opacity-0 group-hover/button:opacity-100
+transition whitespace-nowrap">
+
+            You cannot downgrade your plan<br>
+            until within 30 days of your next<br>
+            billing date.
+
+            <!-- arrow -->
+            <div class="absolute left-1/2 -translate-x-1/2 top-full
+w-0 h-0 border-l-8 border-r-8 border-t-8
+border-l-transparent border-r-transparent border-t-gray-800"></div>
+
+        </div>
+    </div>
+
+    <hr class="mb-5">
+
+    <ul class="space-y-4 text-sm">
+
+        <li class="flex gap-2">
+            <span class="text-green-400">✦</span>
+            <span>
+Primary user + 0 free team members
+<span class="text-gray-400 block">
+(extra team members for $35/month)
+</span>
+</span>
+        </li>
+
+        <li class="flex gap-2">
+            <span class="text-green-400">✦</span>
+            Save unlimited properties
+        </li>
+
+        <li class="flex gap-2">
+            <span class="text-green-400">✦</span>
+            <span>
+<b>10 000</b> exports
+<span class="text-gray-400 block">
+(additional exports at $0.02 each)
+</span>
+</span>
+        </li>
+
+        <li class="flex gap-2">
+            <span class="text-green-400">✦</span>
+            <span>
+<b>500</b> free skip traces
+<span class="text-gray-400 block">
+(additional skip tracing at $0.08 each)
+</span>
+</span>
+        </li>
+
+        <li class="flex gap-2">
+            <span class="text-green-400">✦</span>
+            Imports $0.01
+        </li>
+
+    </ul>
+
+</div>
+
+</body>
+</html>
+
